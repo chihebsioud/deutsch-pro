@@ -1,0 +1,1 @@
+body { font-family: sans-serif; background: #f4f4f9; } .app-shell { display: flex; } .sidebar { width: 250px; background: #fff; height: 100vh; } .container { flex: 1; padding: 20px; }
